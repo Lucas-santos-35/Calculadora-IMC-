@@ -1,0 +1,106 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5; /* Fundo cinza claro, padrão de apps modernos */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff; /* Fundo branco limpo */
+    padding: 35px 45px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); /* Sombra suave e profissional */
+    width: 380px;
+    max-width: 90%;
+    text-align: center;
+    border-top: 5px solid #007bff; /* Linha de destaque azul */
+}
+
+h1 {
+    color: #333333;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+    font-weight: 600;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #555555;
+    font-size: 0.95em;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1); /* Efeito de foco suave */
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.05em;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.1s;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.resultado {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f7f9fc;
+    border: 1px solid #e0e0e0;
+    text-align: left;
+    line-height: 1.6;
+    font-size: 1em;
+}
+
+.resultado p {
+    margin: 8px 0;
+}
+
+.resultado strong {
+    color: #007bff;
+    font-weight: 700;
+}
+
+./* No seu arquivo style.css */
+.resultado .classificacao {
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    border: 1px solid; /* Adiciona uma borda simples */
+    /* A cor do texto e da borda será definida pelo JavaScript */
+}
